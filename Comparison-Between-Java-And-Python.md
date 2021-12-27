@@ -15,7 +15,7 @@ But to our surprise in most of the algorithms python perform better then java, w
 ![](https://github.com/nerya0001/Ex3/blob/main/compare_graphs/connected.jpg)
 
 ### Center
-![](https://github.com/nerya0001/Ex3/blob/main/compare_graphs/center.jpg)
+![](https://github.com/nerya0001/Ex3/blob/main/compare_graphs/center1.jpg)
 
 ### TSP (Travelling Salesman Problem)
 ![](https://github.com/nerya0001/Ex3/blob/main/compare_graphs/tsp.jpg)
